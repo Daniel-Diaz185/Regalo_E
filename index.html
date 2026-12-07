@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a2332">
+    <title>¡Feliz Cumpleaños! 🏔️</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navegación por pestañas -->
+    <nav class="nav-tabs-custom" aria-label="Navegación de la expedición">
+        <!-- Nubes decorativas flotantes -->
+        <svg class="nube-nav nube-nav-izquierda" viewBox="0 0 64 40" aria-hidden="true">
+            <path d="M15 34a11 11 0 0 1-1-22A16 16 0 0 1 44 14a10 10 0 0 1 5 20Z"/>
+        </svg>
+        <svg class="nube-nav nube-nav-derecha" viewBox="0 0 64 40" aria-hidden="true">
+            <path d="M15 34a11 11 0 0 1-1-22A16 16 0 0 1 44 14a10 10 0 0 1 5 20Z"/>
+        </svg>
+        <div class="container">
+            <ul class="nav justify-content-center" id="mainTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="tab-inicio" type="button" role="tab"
+                        aria-controls="inicio" aria-selected="true" data-tab="inicio">
+                        <span class="tab-icon" aria-hidden="true">🏔️</span> Inicio
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-galeria" type="button" role="tab"
+                        aria-controls="galeria" aria-selected="false" tabindex="-1" data-tab="galeria">
+                        <span class="tab-icon" aria-hidden="true">📸</span> Galería de IG
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-memes" type="button" role="tab"
+                        aria-controls="memes" aria-selected="false" tabindex="-1" data-tab="memes">
+                        <span class="tab-icon" aria-hidden="true">😂</span> Memes
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-cima" type="button" role="tab"
+                        aria-controls="cima" aria-selected="false" tabindex="-1" data-tab="cima">
+                        <span class="tab-icon" aria-hidden="true">🏆</span> La Cima
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Altímetro de la expedición -->
+    <div class="altimetro-container">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="altimetro-text">⛰️ Altitud: <span id="altitud">0</span>m</span>
+                <span class="altimetro-text" id="nombreBase">Base</span>
+            </div>
+            <div class="altimetro-bar" role="progressbar" aria-label="Progreso de ascenso"
+                aria-valuemin="0" aria-valuemax="3000" aria-valuenow="0">
+                <div class="altimetro-fill" id="altimetroFill"></div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Pestaña 1: Inicio -->
+        <section id="inicio" class="tab-content-section active" role="tabpanel"
+            aria-labelledby="tab-inicio" tabindex="0">
+            <div class="nieve" id="nieve" aria-hidden="true"></div>
+            <h1 class="titulo-principal">¡FELICES 18 (Anciana)! 🎉</h1>
+            <p class="subtitulo">Tu expedición hacia la cima comienza aquí espero tus rodillas aguanten 🏔️</p>
+            <button class="btn-comenzar" type="button" data-tab="galeria">
+                🥾 Comenzar la subida →
+            </button>
+            <div class="montanas-silueta" aria-hidden="true"></div>
+        </section>
+
+        <!-- Pestaña 2: Galería. Reemplaza foto1.jpg, foto2.jpg y foto3.jpg por tus imágenes. -->
+        <section id="galeria" class="tab-content-section" role="tabpanel"
+            aria-labelledby="tab-galeria" tabindex="0" hidden>
+            <h2 class="galeria-titulo">📸 Campamento Base: Recuerdos (Tuyos xd no habia presupuesto para nuestros)</h2>
+            <div class="cuerda-campamento" aria-hidden="true"></div>
+            <div class="polaroid-container">
+                <figure class="polaroid">
+                    <img src="WhatsApp Image 2026-12-06 at 8.24.55 PM (1).jpeg" alt="Recuerdo de la expedición 1">
+                    <figcaption class="polaroid-caption">"Vivimos a diario"</figcaption>
+                </figure>
+                <figure class="polaroid">
+                    <img src="WhatsApp Image 2026-12-06 at 8.24.55 PM.jpeg" alt="Recuerdo de la expedición 2">
+                    <figcaption class="polaroid-caption">"Bite me, bruise me"</figcaption>
+                </figure>
+                <figure class="polaroid">
+                    <img src="WhatsApp Image 2026-12-06 at 8.24.55 PM (2).jpeg" alt="Recuerdo de la expedición 3">
+                    <figcaption class="polaroid-caption">"Todavía no sé porqué"</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Pestaña 3: Memes. Reemplaza meme1.jpg a meme5.jpg por tus imágenes. -->
+        <section id="memes" class="tab-content-section" role="tabpanel"
+            aria-labelledby="tab-memes" tabindex="0" hidden>
+            <h2 class="memes-titulo">🎒 Mochila de <span>Memes</span> para que no vayas sin nada 😂</h2>
+            <div class="memes-grid">
+                <article class="meme-card">
+                    <img class="meme-imagen" src="671247519507322594.jpeg" alt="Meme de cumpleaños 1">
+                    <div class="meme-texto"><p>☠️Tu con mis preguntas pendejas☠️ </p></div>
+                </article>
+                <article class="meme-card">
+                    <img class="meme-imagen" src="AxX forever I love my gf.jpeg" alt="Meme de cumpleaños 2">
+                    <div class="meme-texto"><p>Sin importar que suceda siempre te querre</p></div>
+                </article>
+                <article class="meme-card">
+                    <img class="meme-imagen" src="Algun problema.jpeg" alt="Meme de cumpleaños 3">
+                    <div class="meme-texto"><p>Yo cada que un raro te hacia daño 🔪</p></div>
+                </article>
+                <article class="meme-card">
+                    <img class="meme-imagen" src="Bandeja de entrada • Chats.jpeg" alt="Meme de cumpleaños 4">
+                    <div class="meme-texto"><p>Recuerda que mi amistad por mas jodida que parezca siempre estara 👊</p></div>
+                </article>
+                <article class="meme-card">
+                    <img class="meme-imagen" src="Mecoboy.jpeg" alt="Meme de cumpleaños 5">
+                    <div class="meme-texto"><p>Tu cuando recien me conociste y yo con mis grandes temas de conversacion </p></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Pestaña 4: La cima -->
+        <section id="cima" class="tab-content-section" role="tabpanel"
+            aria-labelledby="tab-cima" tabindex="0" hidden>
+            <div class="bandera-cima" aria-hidden="true">🚩</div>
+            <h2 class="cima-titulo">¡Llegaste a la Cima!</h2>
+            <p class="cima-descripcion">400m de amistad escalados juntos y creo que ya van 3 años</p>
+
+            <button class="sobre-container" type="button" data-bs-toggle="modal" data-bs-target="#cartaModal"
+                aria-label="Abrir tu carta de cumpleaños">
+                <span class="sobre" aria-hidden="true">
+                    <span class="sello">18</span>
+                </span>
+                <span class="sobre-texto">✨ Toca para abrir tu carta ✨</span>
+            </button>
+        </section>
+    </main>
+
+    <!-- Modal de la carta -->
+    <div class="modal fade modal-carta" id="cartaModal" tabindex="-1" aria-labelledby="cartaModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="cartaModalLabel">Feliz cumpleaños Ester</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="carta-contenido">
+                        <p>Querida espero que te haya ido bien,</p>
+                        <p>Hoy cumples 18 años y bueno ya hace varias horas que lo celebras pero es mi turno de deciarte un dia maravilloso y te recomiendo comenzar a cuidar mas tu espalda de anciana.</p>
+                        <p>Ya pasaron 3 años, ni yo me lo esperaba y todo comenzo por tus mañas jajaja, pero gracias por aparecer en mi vida, no sabria que hacer si no estuvieras, quizas seria mas aburrido o triste pero no lo sabre pues aunque es de vez en cuando aun estas en mi vida.</p>
+                        <p>No recuerdo tanto de nosotros, mi memoria sigue fallando como siempre, pero espero que este regalo te haya gustado con las pendejadas y lo random.</p>
+                        <p>¡Feliz cumpleaños te quiero demasido y estare siempre!</p>
+                        <p class="carta-firma">Con cariño,<br>Daniel tu EX favorito jajajaja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bruma breve entre cambios de pestaña -->
+    <div class="bruma-transicion" id="brumaTransicion" aria-hidden="true"></div>
+</body>
+</html>
